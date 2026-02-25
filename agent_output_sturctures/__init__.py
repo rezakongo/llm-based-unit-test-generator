@@ -1,0 +1,4 @@
+from agent_output_sturctures.critic_output_structure import CriticOutputStructure
+from agent_output_sturctures.judge_output_structure import JudgeOutputStructure
+
+__all__ = ['CriticOutputStructure', 'JudgeOutputStructure']

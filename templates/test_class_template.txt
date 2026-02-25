@@ -1,0 +1,10 @@
+import pytest
+from unittest.mock import Mock
+
+class {class_name}:
+    """test class for testing function"""
+    def setup_method(self):
+        """Setup method runs before each test - use this instead of __init__"""
+        # Initialize all mock data here
+
+    #Test functions for {function}
